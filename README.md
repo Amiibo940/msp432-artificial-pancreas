@@ -64,3 +64,44 @@ The glucose monitor sends the latest glucose value to the pump using UART A2.
 ```text
 Monitor P3.3 (TX)  --->  Pump P3.2 (RX)
 Monitor GND        --->  Pump GND
+```
+
+The pump receives the glucose value using a UART receive interrupt and uses the received value to determine insulin delivery and alarm behavior.
+
+## Timing
+
+The monitor uses Timer_A1 with a 10 ms interrupt period.
+
+```text
+500 timer interrupts x 10 ms = 5 seconds
+```
+
+An ADC conversion is triggered every 5 seconds.
+
+The pump servo uses Timer_A0 PWM at approximately 50 Hz with a 20 ms PWM period.
+
+## Repository Structure
+
+```text
+msp432-artificial-pancreas/
+├── monitor/
+│   ├── main.c
+│   ├── lcdLib_432.c
+│   └── lcdLib_432.h
+├── pump/
+│   └── main.c
+└── README.md
+```
+
+## Development Tools
+
+- Texas Instruments MSP432P401R
+- Code Composer Studio
+- C
+- Breadboard prototyping
+
+## Course
+
+ECE 2304 - Introduction to Embedded Systems
+
+The project demonstrates the use of subroutines, low-power modes, Port I/O, timers, PWM, ADC, UART, and interrupt-driven programming.
