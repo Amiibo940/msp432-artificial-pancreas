@@ -102,6 +102,6 @@ msp432-artificial-pancreas/
 
 ## Course
 
-ECE 2304 - Introduction to Embedded Systems
+ECE 2304 - Intro to Microprocessors
 
 The project demonstrates the use of subroutines, low-power modes, Port I/O, timers, PWM, ADC, UART, and interrupt-driven programming.
