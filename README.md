@@ -2,6 +2,14 @@
 
 A two-module embedded systems project built with MSP432 microcontrollers that simulates blood glucose monitoring and automatic insulin delivery.
 
+## Project Documentation
+
+- [Original ECE 2304 final project report (PDF)](docs/project-report.pdf)
+- [Original monitor firmware submission](docs/original-submission/monitor.c)
+- [Original pump firmware submission](docs/original-submission/pump.c)
+
+The original course submissions are retained for reference. The repository's maintained source files are in `monitor/` and `pump/`.
+
 ## Hardware Demonstration
 
 The photos below show the physical two-module MSP432 prototype during classroom testing. Glucose readings and insulin delivery are simulated; this is an educational project, not a medical device.
@@ -107,6 +115,10 @@ msp432-artificial-pancreas/
 ├── pump/
 │   └── main.c
 ├── docs/
+│   ├── project-report.pdf
+│   ├── original-submission/
+│   │   ├── monitor.c
+│   │   └── pump.c
 │   └── images/
 │       ├── monitoring-display.webp
 │       └── reservoir-empty-test.webp
