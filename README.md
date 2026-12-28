@@ -2,6 +2,22 @@
 
 A two-module embedded systems project built with MSP432 microcontrollers that simulates blood glucose monitoring and automatic insulin delivery.
 
+## Hardware Demonstration
+
+The photos below show the physical two-module MSP432 prototype during classroom testing. Glucose readings and insulin delivery are simulated; this is an educational project, not a medical device.
+
+### Monitoring and display test
+
+<img src="docs/images/monitoring-display.webp" alt="Two MSP432 modules, breadboard circuitry, alarm components, and an LCD displaying simulated glucose and reservoir values" width="640">
+
+*The LCD displays the simulated glucose reading and a remaining reservoir of 10.0 mL. The breadboard contains the display, LED, and buzzer circuitry.*
+
+### Reservoir-empty test
+
+<img src="docs/images/reservoir-empty-test.webp" alt="Two powered MSP432 boards connected to a breadboard and LCD displaying the simulated empty-reservoir state" width="440">
+
+*The LCD displays the simulated empty-reservoir state during hardware testing.*
+
 ## Project Overview
 
 The system is divided into two independent MSP432 modules:
@@ -90,6 +106,10 @@ msp432-artificial-pancreas/
 │   └── lcdLib_432.h
 ├── pump/
 │   └── main.c
+├── docs/
+│   └── images/
+│       ├── monitoring-display.webp
+│       └── reservoir-empty-test.webp
 └── README.md
 ```
 
