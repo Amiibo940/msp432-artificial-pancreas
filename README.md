@@ -104,6 +104,16 @@ An ADC conversion is triggered every 5 seconds.
 
 The pump servo uses Timer_A0 PWM at approximately 50 Hz with a 20 ms PWM period.
 
+## Testing and Validation
+
+The [original project report](docs/project-report.pdf) documents four classroom test cases: normal simulated glucose, elevated simulated glucose, the high-glucose alarm and reservoir depletion. The hardware photographs provide additional evidence of the display and reservoir-empty condition.
+
+## Limitations
+
+- The ADC-derived simulated glucose value can reach 400 mg/dL, but the current UART message is one byte; values above 255 are saturated to 255 before transmission. The pump therefore does not receive the full measurement range.
+- The glucose input is a potentiometer simulation, and the servo represents delivery rather than measuring an actual fluid dose.
+- The firmware and thresholds are coursework demonstrations, not validated clinical control logic or treatment recommendations.
+
 ## Repository Structure
 
 ```text
